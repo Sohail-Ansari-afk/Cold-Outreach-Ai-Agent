@@ -1,0 +1,5 @@
+# One email or @domain per line. Anything listed here is never emailed.
+service@midlothianplumbing.com
+info@thermwise.co.uk
+info@thegardenerlandscaping.net
+service@parkviewlawncare.com

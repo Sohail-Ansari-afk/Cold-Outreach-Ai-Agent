@@ -1,0 +1,1 @@
+# One email or @domain per line. Anything listed here is never emailed.

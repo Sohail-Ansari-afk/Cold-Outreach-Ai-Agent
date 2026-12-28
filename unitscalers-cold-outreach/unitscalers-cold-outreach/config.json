@@ -1,0 +1,23 @@
+{
+  "sender_name": "",
+  "sender_title": "Founder",
+  "sender_email": "official@unitscalers.com",
+  "business_name": "UnitScalers",
+  "website": "https://unitscalers.com",
+  "postal_address": "",
+  "booking_link": "https://calendly.com/unitscalers/30min",
+  "daily_cap": 20,
+  "followup1_after_days": 4,
+  "followup2_after_days": 5,
+  "send_weekdays_only": true,
+  "min_seconds_between_sends": 90,
+  "max_seconds_between_sends": 240,
+  "mode": "draft",
+  "target": {
+    "trades": ["plumbing", "HVAC", "electrical", "cleaning", "landscaping"],
+    "countries": ["India"],
+    "min_staff": 3,
+    "max_staff": 20,
+    "focus_trade_this_month": ""
+  }
+}
