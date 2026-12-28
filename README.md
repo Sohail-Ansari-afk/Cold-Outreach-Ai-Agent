@@ -1,5 +1,7 @@
 # UnitScalers Cold Outreach AI Agent
 
+![UnitScalers Cold Outreach AI Agent Demo — Emails, Instagram & WhatsApp](results/recordings/demo.gif)
+
 Autonomous multi-channel outreach workspace for **UnitScalers** targeting trade and service businesses (plumbing, HVAC, electrical, cleaning, landscaping, roofing, joinery) across the UK, US, and Canada.
 
 ## Channels & Skills
